@@ -1,0 +1,23 @@
+<html>
+    <head>
+        <script>
+            var a ;
+
+            do{
+                var ans = prompt("What is the capital of India: "); 
+
+                if(ans=="delhi")
+                {
+                    document.write("<center><h1> Correct Answer");
+                    a=false;
+                }else{
+                    a = confirm("Incorrect answer \nDo you want to try again ?");
+                    if(a==false)
+                        document.write("<center><h1>Better luck next time");    
+                }
+            }while(a==true);
+
+
+        </script>
+    </head>
+</html>
